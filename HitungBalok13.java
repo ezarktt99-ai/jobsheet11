@@ -27,5 +27,7 @@ public class HitungBalok13 {
 
         vol = hitungVolume(t, p, l);
         System.out.println("Volume Balok adalah " + vol);
+        
+        input.close();
     }
 }
